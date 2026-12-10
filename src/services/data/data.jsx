@@ -128,10 +128,10 @@ export const WorkFlows = [
 
 export const References = [
 	{ 
-		name: 'Aaron B. Russell', 
-		company: 'Rocket Dog Creative Ltd, United Kingdom', 
-		position: 'Managing Director & CTO',
-		contact: '+44 20 7183 7813 • rocketdogcreative.com • filesanctuary.net'
+		name: 'Hamish Gardiner', 
+		company: 'Eclipse Travel', 
+		position: 'IT Manager',
+		contact: '040 687 4136 • hamish@eclipsetravel.com.au'
 	},
 	{ 
 		name: 'Warren L. Chaudhry', 
