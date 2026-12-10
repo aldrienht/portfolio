@@ -1,36 +1,32 @@
-import React, { Component } from 'react';
-import NavigationLinks from "../navigation_links";
+import NavigationLinks from '../navigation_links';
 import * as data from '../../services/data/data';
 
-class Contact extends Component {
+function Contact() {
+  return (
+    <div className="Contact">
+      <NavigationLinks />
 
-  renderContactWays(){
-    const ways = data.ContactWays.map((data, id) => {
-      return( <li key={id}><i className={data.icon}></i>{data.text}</li> )
-    });
+      <section className="resume-section p-3 p-lg-5 d-flex flex-column" id="contact">
+        <div className="my-auto">
+          <h2 className="mb-5">Contact Me</h2>
 
-    return <ul className="fa-ul mb-0 contact_ways">{ ways }</ul>
-  }
-
-  render() {
-    const self = this;
-
-    return (
-      <div className="Contact">
-        <NavigationLinks />
-        
-  			<section className="resume-section p-3 p-lg-5 d-flex flex-column" id="contact">
-          <div className="my-auto">
-            <h2 className="mb-5">Contact Me</h2>
-
-            <div className="mb-3">If you find my skills and work experiences appropriate to your job openings, please feel free to contact me using the following:</div>
-            <br/>
-            { self.renderContactWays() }
+          <div className="mb-3">
+            If you find my skills and work experiences appropriate to your job openings, please feel
+            free to contact me using the following:
           </div>
-        </section>
-      </div>
-    );
-  }
+          <br />
+          <ul className="fa-ul mb-0 contact_ways">
+            {data.ContactWays.map((item, id) => (
+              <li key={id}>
+                <i className={item.icon}></i>
+                {item.text}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </div>
+  );
 }
 
 export default Contact;

@@ -1,13 +1,12 @@
 export const BasicInfo = {
   firstName: 'Aldrien',
   lastName: 'Hate',
-  address: 'No. 80 Upper Kalaklan, Olongapo City,  Zambales PH 2200',
+  address: 'Olongapo City,  Zambales PH 2200',
   email: 'aldrienhate@yahoo.com'
 };
 
 export const professionalOverview = `
-	I've been working for 6 years as a software developer, focusing on Ruby on Rails development.
-  I do backend, like data management/manipulations, unit & integration testing (RSPEC, Minitest, Cucumber) and creating APIs, and also do front-end development using ReactJs.
+I have been in the software engineering industry for more than a decade, my experiences and knowledge gained are my assets. Technology is rapidly evolving, with new developments constantly emerging - I always willing to learn new things in order to stay fit for my work position.
 `;
 
 export const PublicProfileLinks = [
@@ -23,6 +22,22 @@ export const Education = [
 ];
 
 export const WorkExperiences = [
+	{ 
+		position: 'FullStack Ruby on Rails Developer',
+		date: 'Oct 20125 - Present',
+		company: 'Vivid Expeditions Pty Ltd / Eclipse Travel',
+		location: 'Remote • Sydney, Australia',
+		website: 'https://eclipsetravel.com.au/',
+		description: ''
+	},
+	{ 
+		position: 'FullStack Ruby on Rails Developer',
+		date: 'Feb 2018 - Sep 2025',
+		company: 'Heavyweight Ecommerse App Ltd. / BoosterSEO / Rivo',
+		location: 'Remote • Las Vegas, Nevada',
+		website: 'https://www.boosterseo.com | https://www.rivo.io',
+		description: ''
+	},
 	{ 
 		position: 'Ruby on Rails Developer',
 		date: 'May 2017 - Nov 2017',
@@ -56,15 +71,7 @@ export const WorkExperiences = [
 		description: ''
 	},
 	{
-		position: 'Admin/Student Assistant',
-		date: 'Jun 2009 - Mar 2012',
-		company: 'Mondriaan Aura College',
-		location: 'Subic Bay Freeport Zone, Philippines',
-		website: 'http://www.aura.edu.ph',
-		description: ''
-	},
-	{
-		position: 'Assistant Web Developer/Designer (OJT)',
+		position: 'Assistant Web Developer/Designer',
 		date: 'Apr 2011 - Jun 2011',
 		company: 'Subic Bay Yacht Club',
 		location: 'Subic Bay Freeport Zone, Philippines',
@@ -113,7 +120,7 @@ export const WorkFlows = [
 	{ work: 'Data Modelling/Architecture' },
 	{ work: 'API Design' },
 	{ work: 'Unit and Interation Testing' },
-	{ work: 'Cross Browser Testing &amp; Debugging' },
+	{ work: 'Cross Browser Testing & Debugging' },
 	{ work: 'Responsive Design' },
 	{ work: 'Cross Functional Teams' },
 	{ work: 'Agile Development & Scrum' }
@@ -145,7 +152,8 @@ export const ContactWays = [
 	{ icon: 'icon fa fa-skype fa-2x', type: 'skype', text: 'aldrienhate' },
 	{ icon: 'icon fa fa-linkedin fa-2x', type: 'linkedin', text: 'https://www.linkedin.com/in/aldrien-hate-29bb5870' },
 	{ icon: 'icon fa fa-mobile fa-3x', type: 'number', text: '+63 949 434 5804' },
-	{ icon: 'icon fa fa-facebook fa-2x', type: 'facebook', text: 'https://www.facebook.com/aldrienhate' }
+	{ icon: 'icon fa fa-facebook fa-2x', type: 'facebook', text: 'https://www.facebook.com/aldrienhate' },
+	{ icon: 'icon fa fa-github fa-2x', type: 'github', text: 'https://github.com/aldrienht' },
 ];
 
 export const Interests = `
