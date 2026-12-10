@@ -1,4 +1,4 @@
-import React from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
 import About from '../components/pages/About';
 import Contact from '../components/pages/Contact';
@@ -9,28 +9,22 @@ import Interest from '../components/pages/Interest';
 import References from '../components/pages/References';
 import NotFound from '../components/pages/NotFound';
 
-import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
-
-export default class AppRoutes extends React.Component {
-	render() {
-		return(
-			<Router>
-				<Switch>
-	        <Route exact path='/' component={About}/>
-				  <Route exact path='/about' component={About}/>
-				  <Route exact path='/contact' component={Contact}/>
-				  <Route exact path='/work_experience' component={WorkExperience}/>
-				  <Route exact path='/education' component={Education}/>
-				  <Route exact path='/skills' component={Skills}/>
-				  <Route exact path='/references' component={References}/>
-				  <Route exact path='/interest' component={Interest}/>
-				  <Route exact path='/contact' component={Contact}/>
-
-				  {/* when none of the above match, <NoMatch> will be rendered */}
-				  <Route component={NotFound}/>
-			  </Switch>
-		  </Router>
-		)
-	}
-
+function AppRoutes() {
+  return (
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <Routes>
+        <Route path="/" element={<About />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work_experience" element={<WorkExperience />} />
+        <Route path="/education" element={<Education />} />
+        <Route path="/skills" element={<Skills />} />
+        <Route path="/references" element={<References />} />
+        <Route path="/interest" element={<Interest />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
+
+export default AppRoutes;

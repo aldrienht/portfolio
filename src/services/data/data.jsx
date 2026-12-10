@@ -1,7 +1,7 @@
 export const BasicInfo = {
   firstName: 'Aldrien',
   lastName: 'Hate',
-  address: 'No. 80 Upper Kalaklan, Olongapo City,  Zambales PH 2200',
+  address: 'Olongapo City,  Zambales PH 2200',
   email: 'aldrienhate@yahoo.com'
 };
 
@@ -24,7 +24,15 @@ export const Education = [
 export const WorkExperiences = [
 	{ 
 		position: 'FullStack Ruby on Rails Developer',
-		date: 'Feb 2018 - Jan 2024',
+		date: 'Oct 20125 - Present',
+		company: 'Vivid Expeditions Pty Ltd / Eclipse Travel',
+		location: 'Remote • Sydney, Australia',
+		website: 'https://eclipsetravel.com.au/',
+		description: ''
+	},
+	{ 
+		position: 'FullStack Ruby on Rails Developer',
+		date: 'Feb 2018 - Sep 2025',
 		company: 'Heavyweight Ecommerse App Ltd. / BoosterSEO / Rivo',
 		location: 'Remote • Las Vegas, Nevada',
 		website: 'https://www.boosterseo.com | https://www.rivo.io',
@@ -112,7 +120,7 @@ export const WorkFlows = [
 	{ work: 'Data Modelling/Architecture' },
 	{ work: 'API Design' },
 	{ work: 'Unit and Interation Testing' },
-	{ work: 'Cross Browser Testing &amp; Debugging' },
+	{ work: 'Cross Browser Testing & Debugging' },
 	{ work: 'Responsive Design' },
 	{ work: 'Cross Functional Teams' },
 	{ work: 'Agile Development & Scrum' }
